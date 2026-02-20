@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Greeting App – Say Hello!</title>
+  <meta name="description" content="A modern, animated greeting web application. Type your name and experience a delightful hello animation!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient background blobs -->
+  <div class="bg-blob blob-1"></div>
+  <div class="bg-blob blob-2"></div>
+  <div class="bg-blob blob-3"></div>
+
+  <!-- Animation canvas overlays -->
+  <canvas id="confetti-canvas" class="anim-canvas"></canvas>
+  <div id="party-popper-overlay" class="anim-canvas party-overlay"></div>
+  <div id="glow-burst-overlay" class="anim-canvas glow-overlay"></div>
+
+  <!-- Main card -->
+  <main class="card" id="main-card">
+    <div class="card-glow"></div>
+
+    <div class="logo-wrap">
+      <span class="logo-emoji" id="logo-emoji">👋</span>
+    </div>
+
+    <h1 class="title">Greet Yourself</h1>
+    <p class="subtitle">Enter your name and let the magic begin</p>
+
+    <div class="form-group">
+      <label class="input-label" for="name-input">Enter Your Name</label>
+      <div class="input-wrapper">
+        <input
+          id="name-input"
+          type="text"
+          class="name-input"
+          placeholder="Type your name here"
+          autocomplete="off"
+          maxlength="40"
+        />
+        <span class="input-icon">✨</span>
+      </div>
+    </div>
+
+    <button class="greet-btn" id="greet-btn">
+      <span class="btn-text">Greet</span>
+      <span class="btn-icon">🎉</span>
+      <div class="btn-shine"></div>
+    </button>
+
+    <div class="greeting-output" id="greeting-output" aria-live="polite">
+      <span class="greeting-hello">Hello</span>
+      <span class="greeting-name" id="greeting-name"></span>
+      <span class="greeting-wave">🎊</span>
+    </div>
+
+    <div class="animation-badge" id="animation-badge"></div>
+  </main>
+
+  <script src="animations.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
